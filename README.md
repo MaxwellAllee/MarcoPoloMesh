@@ -1,2 +1,2 @@
 # MarcoPoloMesh
-If node here Marco it responds polo
+If node hears Marco it responds polo
